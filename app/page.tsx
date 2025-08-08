@@ -1,8 +1,12 @@
 import React from 'react'
+import {Button} from "@/components/ui/button";
 
 const Page = () => {
   return (
-    <div>Page</div>
+    <div>
+      <h1 className="text-3xl underline">Welcome to converso</h1>
+      <Button>Let's Get Started</Button>
+    </div>
   )
 }
 
